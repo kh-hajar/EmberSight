@@ -1,0 +1,13 @@
+-- TODO (Phase 3) : tables externes Hive/Impala sur le Parquet partitionné de HDFS.
+-- Exemple de structure à adapter :
+--
+-- CREATE EXTERNAL TABLE IF NOT EXISTS zone_features (
+--   zone_id STRING, day DATE,
+--   temp_max DOUBLE, humidity_min DOUBLE, wind_max DOUBLE,
+--   days_without_rain INT, fires_last_30d INT, fire_next_day INT
+-- )
+-- PARTITIONED BY (year INT, month INT)
+-- STORED AS PARQUET
+-- LOCATION '/data/curated/zone_features';
+--
+-- MSCK REPAIR TABLE zone_features;

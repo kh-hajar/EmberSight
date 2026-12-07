@@ -1,0 +1,6 @@
+-- TODO (Phase 3) : 5 requêtes analytiques
+-- 1. Zones qui brûlent le plus par an
+-- 2. Mois les plus à risque
+-- 3. Relation vent / nombre de feux
+-- 4. Évolution annuelle du nombre de feux
+-- 5. Top 10 des zones à risque moyen le plus élevé

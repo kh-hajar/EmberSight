@@ -1,0 +1,31 @@
+# Secrets
+.env
+*.key
+
+# Données (ne jamais pousser de gros fichiers)
+data/raw/*
+data/sample/*
+!data/raw/.gitkeep
+!data/sample/.gitkeep
+
+# Scala / sbt
+target/
+project/target/
+project/project/
+.bsp/
+*.class
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Python (Airflow)
+__pycache__/
+*.pyc
+.venv/
+
+# Docker / OS
+.DS_Store
+Thumbs.db

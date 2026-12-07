@@ -1,0 +1,7 @@
+apiVersion: 1
+providers:
+  - name: EmberSight
+    folder: EmberSight
+    type: file
+    options:
+      path: /var/lib/grafana/dashboards
